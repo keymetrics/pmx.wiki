@@ -13,7 +13,7 @@
 - Front end error logging
 - PM2 map
 - Log system
-
+- Chrome plugin
 
 
 
