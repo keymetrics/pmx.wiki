@@ -1,4 +1,7 @@
 - Private NPM repository: https://github.com/rlidwka/sinopia
-- Proxy query analyser and transformer: https://github.com/alibaba/anyproxy
+- Proxy query analyzer and transformer: https://github.com/alibaba/anyproxy
 - SMTP server: https://github.com/baudehlo/Haraka
+- http/https load balancer with sticky routing
+
+
 
