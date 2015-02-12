@@ -14,6 +14,9 @@
 - PM2 map
 - Log system
 - Chrome plugin
+- Websocket monitoring
+- Low level Javascript profiling
+- Database queries profiling
 
 
 
